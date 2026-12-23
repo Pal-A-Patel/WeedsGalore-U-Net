@@ -1,0 +1,7 @@
+# Python packages used by WeedSegmentation.ipynb
+# The saved models were trained with TensorFlow 2.21.0
+tensorflow
+numpy
+pandas
+matplotlib
+pillow
